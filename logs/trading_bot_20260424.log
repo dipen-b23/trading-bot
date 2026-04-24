@@ -1,0 +1,39 @@
+2026-04-24 01:14:32 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 01:14:57 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 01:15:07 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 01:15:07 | INFO     | trading_bot.cli | Command: account  args: {'command': 'account'}
+2026-04-24 01:15:07 | ERROR    | trading_bot.cli | FAILURE: BINANCE_API_KEY and BINANCE_API_SECRET must be set.
+  Export them or add to a .env file in the project root.
+2026-04-24 02:00:42 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 02:00:42 | INFO     | trading_bot.cli | Command: account  args: {'command': 'account'}
+2026-04-24 02:00:42 | ERROR    | trading_bot.cli | FAILURE: BINANCE_API_KEY and BINANCE_API_SECRET must be set.
+  Export them or add to a .env file in the project root.
+2026-04-24 02:02:33 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 02:02:42 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 02:02:47 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 02:02:47 | INFO     | trading_bot.cli | Command: account  args: {'command': 'account'}
+2026-04-24 02:02:47 | ERROR    | trading_bot.cli | FAILURE: BINANCE_API_KEY and BINANCE_API_SECRET must be set.
+  Export them or add to a .env file in the project root.
+2026-04-24 02:03:20 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 02:03:20 | INFO     | trading_bot.cli | Command: account  args: {'command': 'account'}
+2026-04-24 02:03:20 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-24 02:13:14 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 02:13:14 | INFO     | trading_bot.cli | Command: place  args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'qty': 0.01, 'price': None, 'stop_price': None, 'tif': 'GTC'}
+2026-04-24 02:13:14 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-24 02:13:14 | INFO     | trading_bot.orders | Building MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-04-24 02:13:14 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2026-04-24 02:13:15 | INFO     | trading_bot.client | Order placed successfully: orderId=13067196545 status=NEW
+2026-04-24 02:13:15 | INFO     | trading_bot.cli | SUCCESS: Order 13067196545 placed — status: NEW
+2026-04-24 02:13:22 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 02:13:22 | INFO     | trading_bot.cli | Command: account  args: {'command': 'account'}
+2026-04-24 02:13:22 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-24 18:15:04 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 18:15:04 | INFO     | trading_bot.cli | Command: place  args: {'command': 'place', 'symbol': 'ETHUSDT', 'side': 'SELL', 'order_type': 'MARKET', 'qty': 0.1, 'price': None, 'stop_price': None, 'tif': 'GTC'}
+2026-04-24 18:15:04 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2026-04-24 18:15:04 | INFO     | trading_bot.orders | Building MARKET order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'quantity': 0.1, 'type': 'MARKET'}
+2026-04-24 18:15:04 | INFO     | trading_bot.client | Placing order: {'symbol': 'ETHUSDT', 'side': 'SELL', 'quantity': 0.1, 'type': 'MARKET'}
+2026-04-24 18:15:05 | INFO     | trading_bot.client | Order placed successfully: orderId=8662995036 status=NEW
+2026-04-24 18:15:05 | INFO     | trading_bot.cli | SUCCESS: Order 8662995036 placed — status: NEW
+2026-04-24 18:18:20 | INFO     | trading_bot | Logging initialised — file: logs\trading_bot_20260424.log
+2026-04-24 18:18:20 | INFO     | trading_bot.cli | Command: account  args: {'command': 'account'}
+2026-04-24 18:18:20 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)

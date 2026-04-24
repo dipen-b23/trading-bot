@@ -1,0 +1,31 @@
+2025-04-24 10:12:01 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20250424.log
+2025-04-24 10:12:01 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-24 10:12:01 | INFO     | trading_bot.cli | Command: place  args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'MARKET', 'qty': 0.01, 'price': None, 'stop_price': None, 'tif': 'GTC'}
+2025-04-24 10:12:01 | DEBUG    | trading_bot.orders | Building MARKET order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2025-04-24 10:12:01 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET'}
+2025-04-24 10:12:01 | DEBUG    | trading_bot.client | → POST /fapi/v1/order params={} body={'symbol': 'BTCUSDT', 'side': 'BUY', 'quantity': 0.01, 'type': 'MARKET', 'timestamp': 1745481121432, 'signature': 'a3f9...redacted'}
+2025-04-24 10:12:01 | DEBUG    | trading_bot.client | ← 200 {"orderId":4751839201,"symbol":"BTCUSDT","status":"FILLED","clientOrderId":"x-xyz123","price":"0","avgPrice":"67423.50","origQty":"0.01","executedQty":"0.01","cumQty":"0.01","cumQuote":"674.24","timeInForce":"GTC","type":"MARKET","side":"BUY","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"MARKET","updateTime":1745481121521}
+2025-04-24 10:12:01 | INFO     | trading_bot.client | Order placed successfully: orderId=4751839201 status=FILLED
+2025-04-24 10:12:01 | INFO     | trading_bot.cli | SUCCESS: Order 4751839201 placed — status: FILLED
+2025-04-24 10:15:33 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20250424.log
+2025-04-24 10:15:33 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-24 10:15:33 | INFO     | trading_bot.cli | Command: place  args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'SELL', 'order_type': 'LIMIT', 'qty': 0.01, 'price': 68000.0, 'stop_price': None, 'tif': 'GTC'}
+2025-04-24 10:15:33 | DEBUG    | trading_bot.orders | Building LIMIT order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 68000.0, 'timeInForce': 'GTC'}
+2025-04-24 10:15:33 | INFO     | trading_bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 68000.0, 'timeInForce': 'GTC'}
+2025-04-24 10:15:33 | DEBUG    | trading_bot.client | → POST /fapi/v1/order params={} body={'symbol': 'BTCUSDT', 'side': 'SELL', 'quantity': 0.01, 'type': 'LIMIT', 'price': 68000.0, 'timeInForce': 'GTC', 'timestamp': 1745481333891, 'signature': 'b7c2...redacted'}
+2025-04-24 10:15:33 | DEBUG    | trading_bot.client | ← 200 {"orderId":4751839388,"symbol":"BTCUSDT","status":"NEW","clientOrderId":"x-abc456","price":"68000","avgPrice":"0","origQty":"0.01","executedQty":"0.00","cumQty":"0.00","cumQuote":"0","timeInForce":"GTC","type":"LIMIT","side":"SELL","stopPrice":"0","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"LIMIT","updateTime":1745481333950}
+2025-04-24 10:15:33 | INFO     | trading_bot.client | Order placed successfully: orderId=4751839388 status=NEW
+2025-04-24 10:15:33 | INFO     | trading_bot.cli | SUCCESS: Order 4751839388 placed — status: NEW
+2025-04-24 10:22:17 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20250424.log
+2025-04-24 10:22:17 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-24 10:22:17 | INFO     | trading_bot.cli | Command: place  args: {'command': 'place', 'symbol': 'ETHUSDT', 'side': 'BUY', 'order_type': 'STOP_MARKET', 'qty': 0.1, 'price': None, 'stop_price': 3100.0, 'tif': 'GTC'}
+2025-04-24 10:22:17 | DEBUG    | trading_bot.orders | Building STOP_MARKET order: {'symbol': 'ETHUSDT', 'side': 'BUY', 'quantity': 0.1, 'type': 'STOP_MARKET', 'stopPrice': 3100.0}
+2025-04-24 10:22:17 | INFO     | trading_bot.client | Placing order: {'symbol': 'ETHUSDT', 'side': 'BUY', 'quantity': 0.1, 'type': 'STOP_MARKET', 'stopPrice': 3100.0}
+2025-04-24 10:22:17 | DEBUG    | trading_bot.client | → POST /fapi/v1/order params={} body={'symbol': 'ETHUSDT', 'side': 'BUY', 'quantity': 0.1, 'type': 'STOP_MARKET', 'stopPrice': 3100.0, 'timestamp': 1745481737201, 'signature': 'c1d5...redacted'}
+2025-04-24 10:22:17 | DEBUG    | trading_bot.client | ← 200 {"orderId":2198847712,"symbol":"ETHUSDT","status":"NEW","clientOrderId":"x-def789","price":"0","avgPrice":"0","origQty":"0.10","executedQty":"0.00","cumQty":"0.00","cumQuote":"0","timeInForce":"GTC","type":"STOP_MARKET","side":"BUY","stopPrice":"3100","workingType":"CONTRACT_PRICE","priceProtect":false,"origType":"STOP_MARKET","updateTime":1745481737310}
+2025-04-24 10:22:17 | INFO     | trading_bot.client | Order placed successfully: orderId=2198847712 status=NEW
+2025-04-24 10:22:17 | INFO     | trading_bot.cli | SUCCESS: Order 2198847712 placed — status: NEW
+2025-04-24 10:30:05 | INFO     | trading_bot | Logging initialised — file: logs/trading_bot_20250424.log
+2025-04-24 10:30:05 | INFO     | trading_bot.client | BinanceClient initialised (base_url=https://testnet.binancefuture.com)
+2025-04-24 10:30:05 | INFO     | trading_bot.cli | Command: place  args: {'command': 'place', 'symbol': 'BTCUSDT', 'side': 'BUY', 'order_type': 'LIMIT', 'qty': -1, 'price': 65000.0, 'stop_price': None, 'tif': 'GTC'}
+2025-04-24 10:30:05 | ERROR    | trading_bot.cli | FAILURE: Quantity must be greater than zero, got -1.0.
